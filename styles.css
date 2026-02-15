@@ -1,0 +1,11 @@
+h2{
+    animation: pointdown 1s infinite alternate-reverse;
+}
+@keyframes pointdown{
+    0%{
+       transform: translatex(0px)
+    }
+    100%{
+       transform: translatex(16px)
+    }
+}
